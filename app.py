@@ -40,7 +40,7 @@ def get_weather(city):
 
 st.set_page_config(page_title="AgriVerse", page_icon="🌱", layout="wide")
 
-st.title("🌱 AI Soil Advisory Dashboard")
+st.title("AI Soil Advisory Dashboard")
 
 # ================= LANGUAGE SELECT =================
 
