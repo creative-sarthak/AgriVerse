@@ -1,0 +1,3 @@
+Farmers often lack access to timely soil analysis and crop recommendations. Traditional soil testing is time-consuming and costly. This project proposes an AI-based system that analyzes soil images using deep learning techniques to identify soil type and recommend suitable crops based on seasonal and weather conditions.
+
+streamlit run app.py
